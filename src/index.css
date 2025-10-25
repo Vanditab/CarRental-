@@ -1,0 +1,27 @@
+/* FONT IMPORT SABSE UPAR HONA CHAHIYE */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/* Tailwind ki base styles import karo */
+@tailwind base;
+/* Tailwind ki component styles import karo */
+@tailwind components;
+/* Tailwind ki utility (helper) styles import karo */
+@tailwind utilities;
+
+/* YAHAN PAR AAPKE CUSTOM STYLES HAIN */
+@layer base {
+  
+  /* === YEH RAHE AAPKE COLORS === */
+  :root {
+    --color-primary: #2563EB;
+    --color-primary-dull: #1F58D8;
+    --color-light: #F1F5F9;
+    --color-borderColor: #c4c7d2;
+  }
+
+  /* Font ko poori body par apply karo */
+  * {
+    font-family: "Outfit", sans-serif;
+  }
+}
+
